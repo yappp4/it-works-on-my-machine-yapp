@@ -1,0 +1,6 @@
+It works on my machine — DEBUG=true is still on, the 03:12 deploy hit the cache Sara cleared at lunch, and it died in front of the CTO.
+run exit=0
+chars: 135
+lines: 0
+repr: 'It works on my machine — DEBUG=true is still on, the 03:12 deploy hit the cache Sara cleared at lunch, and it died in front of the CTO.'
+LOCAL OK
